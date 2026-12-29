@@ -8,7 +8,7 @@ device integration, data validation and regression tests. The projects below are
 <td width="50%" valign="top">
 <a href="https://github.com/MKaganUlker/support-agent-evals"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg"><img src="assets/results-light.svg" alt="Test cases passed after each change to the agent"></picture></a>
 <h4><a href="https://github.com/MKaganUlker/support-agent-evals">support-agent-evals</a></h4>
-An LLM support agent that looks things up, checks orders and starts a return only after the customer agrees. CI runs it on real open models and fails when it gets worse.
+An LLM support agent that looks things up, checks orders and starts a return only after the customer agrees. CI runs it on real open models and fails when it gets worse. <a href="https://mkaganulker.github.io/support-agent-evals/">Read its conversations</a>
 <br><br><code>LangGraph</code> <code>Ollama</code> <code>Python</code>
 </td>
 <td width="50%" valign="top">
@@ -51,7 +51,7 @@ UI and API tests in Chromium, Firefox and WebKit. They found a real timing bug t
 **Backend and delivery**
 
 - [**fastapi-cloud-deploy**](https://github.com/MKaganUlker/fastapi-cloud-deploy): every push builds the image, migrates PostgreSQL and deploys to a temporary Kubernetes cluster. Terraform for AWS ECS is validated, not applied.
-- [**fastapi-task-queue**](https://github.com/MKaganUlker/fastapi-task-queue): long jobs with Celery and Redis: progress, retries with backoff, downloadable reports, scheduled cleanup.
+- [**fastapi-task-queue**](https://github.com/MKaganUlker/fastapi-task-queue): long jobs with Celery and Redis: progress, retries with backoff, downloadable reports, and a Grafana dashboard with tested alerts.
 - [**offline-release-manager**](https://github.com/MKaganUlker/offline-release-manager): publishes and verifies Windows programs for machines without a network, such as lab PCs.
 
 [LinkedIn](https://www.linkedin.com/in/mkaganulker/)
