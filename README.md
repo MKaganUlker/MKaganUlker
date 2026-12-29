@@ -1,7 +1,6 @@
 ### Software developer in Istanbul, working on Python backends, test automation and measuring AI systems
 
-At work I build Python software for medical diagnostic and laboratory workflows: desktop applications, serial and USB
-device integration, data validation and regression tests. The projects below are my own.
+The projects below are my own, and each one is tested in CI on every push.
 
 <table>
 <tr>
@@ -52,6 +51,6 @@ UI and API tests in Chromium, Firefox and WebKit. They found a real timing bug t
 
 - [**fastapi-cloud-deploy**](https://github.com/MKaganUlker/fastapi-cloud-deploy): every push builds the image, migrates PostgreSQL and deploys to a temporary Kubernetes cluster. Terraform for AWS ECS is validated, not applied.
 - [**fastapi-task-queue**](https://github.com/MKaganUlker/fastapi-task-queue): long jobs with Celery and Redis: progress, retries with backoff, downloadable reports, and a Grafana dashboard with tested alerts.
-- [**offline-release-manager**](https://github.com/MKaganUlker/offline-release-manager): publishes and verifies Windows programs for machines without a network, such as lab PCs.
+- [**offline-release-manager**](https://github.com/MKaganUlker/offline-release-manager): publishes and verifies Windows programs for machines without network access.
 
 [LinkedIn](https://www.linkedin.com/in/mkaganulker/)
