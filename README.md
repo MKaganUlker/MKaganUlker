@@ -1,30 +1,43 @@
-# Muhammed Kağan Ülker
+### Software developer in Istanbul, working on Python backends, test automation and measuring AI systems
 
-Software developer in Istanbul. I build Python software for medical diagnostic and laboratory
-workflows: desktop applications, serial and USB device integration, data validation and
-regression tests. In my own projects I work on backend services and on measuring how well
-AI systems work.
+At work I build Python software for medical diagnostic and laboratory workflows: desktop applications, serial and USB
+device integration, data validation and regression tests. The projects below are my own.
 
-## Projects
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MKaganUlker/support-agent-evals"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg"><img src="assets/results-light.svg" alt="Test cases passed after each change to the agent"></picture></a>
+<h4><a href="https://github.com/MKaganUlker/support-agent-evals">support-agent-evals</a></h4>
+An LLM support agent that looks things up, checks orders and starts a return only after the customer agrees. CI runs it on real open models and fails when it gets worse.
+<br><br><code>LangGraph</code> <code>Ollama</code> <code>Python</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://mkaganulker.github.io/rageval-dashboard/"><img src="assets/dashboard.png" alt="RAGEval dashboard with the questions a retrieval run got wrong"></a>
+<h4><a href="https://github.com/MKaganUlker/rageval">rageval</a> and its <a href="https://github.com/MKaganUlker/rageval-dashboard">dashboard</a></h4>
+A framework that measures whether a RAG system finds the right document, and a React page that shows where it fails. <a href="https://mkaganulker.github.io/rageval-dashboard/">Live demo</a>
+<br><br><code>Python</code> <code>Pydantic</code> <code>React</code> <code>TypeScript</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MKaganUlker/spark-data-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demand-dark.svg"><img src="assets/demand-light.svg" alt="Average New York taxi trips by weekday and hour"></picture></a>
+<h4><a href="https://github.com/MKaganUlker/spark-data-pipeline">spark-data-pipeline</a></h4>
+2.96 million New York taxi trips, checked row by row. Nothing is dropped silently: every rejected trip keeps its reason.
+<br><br><code>PySpark</code> <code>Parquet</code> <code>pytest</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/MKaganUlker/playwright-qa-suite"><img src="assets/demo.gif" alt="A web app being driven by the test suite"></a>
+<h4><a href="https://github.com/MKaganUlker/playwright-qa-suite">playwright-qa-suite</a></h4>
+UI and API tests in Chromium, Firefox and WebKit. They found a real timing bug that lost what the user typed.
+<br><br><code>Playwright</code> <code>pytest</code> <code>GitHub Actions</code>
+</td>
+</tr>
+</table>
 
-| Project | What it shows |
-|---|---|
-| [**support-agent-evals**](https://github.com/MKaganUlker/support-agent-evals) | LLM support agent (LangGraph) with tools and an approval step for returns. CI runs open models on 26 + 12 cases and fails when the agent gets worse |
-| [**rageval**](https://github.com/MKaganUlker/rageval) | Python framework that measures retrieval quality in RAG pipelines: Hit Rate, Recall, Precision, MRR. Typed, tested on Python 3.10 to 3.12 |
-| [**rageval-dashboard**](https://github.com/MKaganUlker/rageval-dashboard) | React and TypeScript dashboard for those runs, on 100 real SQuAD questions. [Live demo](https://mkaganulker.github.io/rageval-dashboard/) |
-| [**fastapi-cloud-deploy**](https://github.com/MKaganUlker/fastapi-cloud-deploy) | FastAPI and PostgreSQL service that CI deploys to a Kubernetes (kind) cluster on every push; Terraform for AWS ECS, validated but not applied |
-| [**fastapi-task-queue**](https://github.com/MKaganUlker/fastapi-task-queue) | Background jobs with Celery and Redis: progress, retries with backoff, cancellation, scheduled cleanup |
-| [**spark-data-pipeline**](https://github.com/MKaganUlker/spark-data-pipeline) | PySpark batch pipeline over 2.96 million New York taxi trips; every rejected row keeps its reason |
-| [**playwright-qa-suite**](https://github.com/MKaganUlker/playwright-qa-suite) | UI and API test automation on Chromium, Firefox and WebKit |
+**Backend and delivery**
 
-## Tools
-
-**Languages:** Python, JavaScript, TypeScript, SQL<br>
-**Backend and data:** FastAPI, PostgreSQL, SQLAlchemy, Celery, Redis, PySpark<br>
-**AI:** LangGraph, Ollama, tool calling, LLM and retrieval evaluation<br>
-**Testing:** pytest, Playwright, Vitest<br>
-**Delivery:** Docker, Kubernetes, Terraform, GitHub Actions
-
-## Contact
+- [**fastapi-cloud-deploy**](https://github.com/MKaganUlker/fastapi-cloud-deploy): every push builds the image, migrates PostgreSQL and deploys to a temporary Kubernetes cluster. Terraform for AWS ECS is validated, not applied.
+- [**fastapi-task-queue**](https://github.com/MKaganUlker/fastapi-task-queue): long jobs with Celery and Redis: progress, retries with backoff, downloadable reports, scheduled cleanup.
+- [**offline-release-manager**](https://github.com/MKaganUlker/offline-release-manager): publishes and verifies Windows programs for machines without a network, such as lab PCs.
 
 [LinkedIn](https://www.linkedin.com/in/mkaganulker/)
