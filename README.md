@@ -11,9 +11,9 @@ An LLM support agent that looks things up, checks orders and starts a return onl
 <br><br><code>LangGraph</code> <code>Ollama</code> <code>Python</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://mkaganulker.github.io/rageval-dashboard/"><img src="assets/dashboard.png" alt="RAGEval dashboard comparing two retrieval runs"></a>
+<a href="https://mkaganulker.github.io/rageval-dashboard/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/retrieval-dark.svg"><img src="assets/retrieval-light.svg" alt="Questions with the right document in the top five: word hashing 39, two embedding models 94 each, out of 100"></picture></a>
 <h4><a href="https://github.com/MKaganUlker/rageval">rageval</a> and its <a href="https://github.com/MKaganUlker/rageval-dashboard">dashboard</a></h4>
-A framework that measures whether a RAG system finds the right document, and a React page that compares runs. A small free model took it from 39 to 94 of 100 questions. <a href="https://mkaganulker.github.io/rageval-dashboard/">Live demo</a>
+Measures whether a RAG system finds the right document, with a React page that compares runs. Switching from word hashing to a small embedding model put it in the top five for 94 of 100 questions, up from 39. <a href="https://mkaganulker.github.io/rageval-dashboard/">Live demo</a>
 <br><br><code>Python</code> <code>Pydantic</code> <code>React</code> <code>TypeScript</code>
 </td>
 </tr>
@@ -25,7 +25,7 @@ A help desk with login, two roles and real sessions. If eight people take the sa
 <br><br><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>PostgreSQL</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/MKaganUlker/mobile-qa-suite"><img src="assets/mobile.png" alt="Catalog, order review and confirmation screens of the app under test"></a>
+<a href="https://github.com/MKaganUlker/mobile-qa-suite"><img src="assets/mobile.png" alt="Catalog and order review screens of the app under test"></a>
 <h4><a href="https://github.com/MKaganUlker/mobile-qa-suite">mobile-qa-suite</a></h4>
 Android tests written in plain sentences, run on two Android versions in CI. They found that the app accepts any password.
 <br><br><code>Appium</code> <code>Gherkin</code> <code>pytest-bdd</code>
@@ -47,10 +47,6 @@ UI and API tests in Chromium, Firefox and WebKit. They found a real timing bug t
 </tr>
 </table>
 
-**Backend and delivery**
-
-- [**fastapi-cloud-deploy**](https://github.com/MKaganUlker/fastapi-cloud-deploy): every push builds the image, migrates PostgreSQL and deploys to a temporary Kubernetes cluster. Terraform for AWS ECS is validated, not applied.
-- [**fastapi-task-queue**](https://github.com/MKaganUlker/fastapi-task-queue): long jobs with Celery and Redis: progress, retries with backoff, downloadable reports, and a Grafana dashboard with tested alerts.
-- [**offline-release-manager**](https://github.com/MKaganUlker/offline-release-manager): publishes and verifies Windows programs for machines without network access.
+Also: [**offline-release-manager**](https://github.com/MKaganUlker/offline-release-manager): publishes and verifies Windows programs for machines without network access.
 
 [LinkedIn](https://www.linkedin.com/in/mkaganulker/)
